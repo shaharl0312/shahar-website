@@ -67,6 +67,8 @@ mkdir -p _infra/dist/erosion-calculator && cp tools/erosion-calculator/index.htm
 # Homepage = AI for businesses landing page (assets served from /ai/)
 mkdir -p _infra/dist/ai && cp -r funnel/ai/. _infra/dist/ai/
 cp funnel/ai/index.html _infra/dist/index.html
+# AI guides index at /ai/guides/ (each guide: content/ai-guides/<slug>/ -> /ai/guides/<slug>/)
+mkdir -p _infra/dist/ai/guides && cp -r content/ai-guides/. _infra/dist/ai/guides/
 
 # Guides (SEO content section)
 mkdir -p _infra/dist/guides/trading-account && cp content/guides/trading-account/index.html _infra/dist/guides/trading-account/ && cp -r content/guides/trading-account/screenshots _infra/dist/guides/trading-account/
